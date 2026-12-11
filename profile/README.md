@@ -1,4 +1,9 @@
-# LuminaryXR
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/luminaryxr-logo-dark.png">
+    <img src="assets/luminaryxr-logo-light.png" alt="LuminaryXR" width="420">
+  </picture>
+</h1>
 
 **Talk out loud with history's great scientists.**
 
